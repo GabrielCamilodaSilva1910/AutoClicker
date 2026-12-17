@@ -1,0 +1,13 @@
+# Visual Studio (guarda caminhos absolutos do seu computador)
+.vs/
+*.user
+*.suo
+
+# Arquivos gerados pelo build
+bin/
+obj/
+publish/
+
+# Pacotes e compactados
+*.rar
+*.zip
