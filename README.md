@@ -26,16 +26,6 @@ Para continuar, clique em **Mais informações** e depois em **Executar assim me
 
 Se preferir não confiar no executável pronto, todo o código-fonte está neste repositório e você pode compilar o programa você mesmo (veja [Como Compilar](#como-compilar)).
 
-### Conferir o arquivo (opcional)
-
-O código SHA-256 do `AutoClicker.exe` está na descrição de cada release. Para conferir o arquivo baixado, rode no Prompt de Comando ou no PowerShell:
-
-```bash
-certutil -hashfile AutoClicker.exe SHA256
-```
-
-Se o resultado for igual ao da descrição da release, o arquivo é o mesmo que foi publicado.
-
 ## Funcionalidades
 
 * **Mouse:** clique esquerdo repetido.
@@ -88,3 +78,9 @@ O resultado fica em `bin/Release/net6.0-windows/win-x64/publish/`. O `-p:DebugTy
 ## Aviso
 
 Use com responsabilidade: alguns jogos e sites proíbem automação de cliques e teclas nos termos de uso.
+
+## Licença
+
+Required Notice: Copyright (c) 2026 Gabriel Camilo da Silva (https://github.com/GabrielCamilodaSilva1910/AutoClicker)
+
+Este projeto é distribuído sob a licença **PolyForm Noncommercial 1.0.0** (uso permitido apenas para fins não comerciais). Consulte o arquivo [LICENSE](LICENSE) para os termos completos.
