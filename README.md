@@ -64,19 +64,21 @@ Para rodar o programa compilado em outro computador, é preciso ter o **.NET 6 D
 dotnet publish -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -p:DebugType=none
 ```
 
-O resultado fica em `bin/Release/net6.0-windows/win-x64/publish/`. O `-p:DebugType=none` evita que o caminho da pasta onde você compilou fique gravado no executável.
+O resultado fica em `src/bin/Release/net6.0-windows/win-x64/publish/`. O `-p:DebugType=none` evita que o caminho da pasta onde você compilou fique gravado no executável.
 
 ## Estrutura do Projeto
 
 ```text
 ├── AutoClicker.sln        # Solução do Visual Studio
-├── AutoClicker.csproj     # Projeto (.NET 6, Windows Forms)
-├── Program.cs             # Ponto de entrada
-├── Form1.cs               # Lógica da janela (cliques, teclas e frase)
-├── Form1.Designer.cs      # Layout da janela (gerado pelo designer)
-├── Form1.resx             # Recursos da janela (inclui o ícone)
-├── Mouse-icone.ico        # Ícone do aplicativo
-└── README.md              # Documentação do projeto
+├── LICENSE                # Licença do projeto
+├── README.md              # Documentação do projeto
+└── src/
+    ├── AutoClicker.csproj     # Projeto (.NET 6, Windows Forms)
+    ├── Program.cs             # Ponto de entrada
+    ├── Form1.cs               # Lógica da janela (cliques, teclas e frase)
+    ├── Form1.Designer.cs      # Layout da janela (gerado pelo designer)
+    ├── Form1.resx             # Recursos da janela (inclui o ícone)
+    └── Mouse-icone.ico        # Ícone do aplicativo
 ```
 
 ## Aviso
