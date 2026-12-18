@@ -61,7 +61,7 @@ Para rodar o programa compilado em outro computador, é preciso ter o **.NET 6 D
 ### Gerar um executável único
 
 ```bash
-dotnet publish -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -p:DebugType=none
+dotnet publish src/AutoClicker.csproj -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -p:DebugType=none
 ```
 
 O resultado fica em `src/bin/Release/net6.0-windows/win-x64/publish/`. O `-p:DebugType=none` evita que o caminho da pasta onde você compilou fique gravado no executável.
