@@ -34,6 +34,10 @@ Se preferir não confiar no executável pronto, todo o código-fonte está neste
 * **Tempos configuráveis em milissegundos** (1000 = 1 segundo): intervalo entre cada clique/tecla/repetição da frase e intervalo entre cada letra da frase.
 * Botões **Start** e **Stop**.
 
+<p align="center">
+<img width="458" height="382" alt="image" src="https://github.com/user-attachments/assets/f1c2887f-2afc-4455-a086-440411da6ebd" />
+</p>
+
 ## Tecnologias Utilizadas
 
 * **Linguagem:** C#
